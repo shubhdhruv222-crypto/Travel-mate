@@ -1,15 +1,53 @@
+# Travel Mate
 
-# TravelMate
+A Flutter travel companion app for discovering destinations, saving places, planning itineraries, and sending booking requests. It includes Firebase authentication and Firestore-backed travel features.
 
-A Flutter travel companion with Firebase authentication, destination discovery, saved places, itinerary planning and booking requests.
+## Features
 
-This version adds a shared light/dark/system design system, persistent appearance settings, a redesigned discovery home, responsive destination and package cards, richer destination details and a day-by-day trip timeline. See **TRANSFORMATION.md** for the audit and implementation report and **VALIDATION.md** for current verification results.
+- Discover destinations and travel packages
+- View destination details and photo galleries
+- Sign up and sign in with email/password or Google
+- Save destinations to wishlists and record visited places
+- Create and manage private trip itineraries
+- Customize package plans and send or cancel booking requests
+- Edit your profile and profile photo
+- Switch between light, dark, and system appearance
+- Admin dashboard for managing listings and reviewing user and booking records
 
-Open the `travel_mate` folder containing `pubspec.yaml` in Android Studio. Use your existing Flutter run configuration with `lib/main.dart` as the Dart entrypoint and select a device/emulator. Run `flutter pub get` before launching to install the added shared_preferences plugin. Existing Firebase configuration is included; retain your own configuration if you have changed it.
+## Built with
 
-Existing features remain: email/password and Google sign-in, registration, password reset, profile editing, Firestore wishlists, visited-place memories, customizable package plans, private itineraries and booking request/cancellation. Prices and ratings in the bundled sample catalogue are demonstration data. Bookings are requests and do not process payment or confirm a reservation.
+- Flutter and Dart
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Messaging
+- Riverpod for state management
+- GoRouter for navigation
+- Shared Preferences for saved appearance settings
 
-This design update requires no new Firestore collections or rule changes. For initial Firebase installation, use **BACKEND_SETUP.md**. **UPGRADE.md** describes the earlier planner/catalogue upgrade; its database deployment steps are only needed if your backend does not already support those existing features.
+## Run locally
 
-# Travel-mate
-A Flutter app for discovering destinations and planning trips, with Firebase integration.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/shubhdhruv222-crypto/Travel-mate.git
+   ```
+
+2. Open the project folder in Android Studio or VS Code.
+3. Install the Flutter dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Configure Firebase for your own project. Review `BACKEND_SETUP.md` and update the generated Firebase configuration for your platforms as needed.
+5. Start the app on a connected device or emulator:
+
+   ```bash
+   flutter run
+   ```
+
+## Notes
+
+- Prices and ratings in the bundled sample catalogue are demonstration data.
+- Booking actions submit requests; they do not process payments or confirm reservations.
+- See `BACKEND_SETUP.md` for Firebase setup. `UPGRADE.md` documents the earlier planner and catalogue upgrade.
