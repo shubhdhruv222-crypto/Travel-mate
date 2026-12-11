@@ -1,0 +1,188 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function admin() {
+      return request.auth != null && request.auth.token.get('admin', false) == true
+        && exists(/databases/$(database)/documents/adminAccess/$(request.auth.uid))
+        && get(/databases/$(database)/documents/adminAccess/$(request.auth.uid)).data.enabled == true;
+    }
+    match /adminAccess/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+    match /adminActivity/{id} {
+      allow read: if admin();
+      allow create: if admin()
+        && request.resource.data.keys().hasAll(['action','targetPath','label','actorUid','createdAt'])
+        && request.resource.data.keys().hasOnly(['action','targetPath','label','actorUid','createdAt'])
+        && request.resource.data.action in ['created','updated','published','archived','deleted','approved','rejected','cancelled','profile_updated']
+        && request.resource.data.actorUid == request.auth.uid
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.label is string && request.resource.data.label.size() <= 200
+        && request.resource.data.targetPath is string && request.resource.data.targetPath.size() <= 300
+        && request.resource.data.targetPath.matches('^(destinations|packages|users)/.*');
+      allow update, delete: if false;
+    }
+    function validCategories(d) {
+      return d.categories is list && d.categories.size() > 0 && d.categories.size() <= 9
+        && d.categories.hasOnly(['mountains','trekking','sightseeing','beach','river','heritage','wildlife','city','food']);
+    }
+    function validListing(d) {
+      return d.active is bool && d.imageUrl is string && d.imageUrl.matches('https://.*')
+        && d.rating is number && d.rating >= 0 && d.rating <= 5 && validCategories(d);
+    }
+    function validDestination(d) {
+      return validListing(d) && d.name is string && d.name.size() > 0 && d.name.size() <= 120
+        && d.country is string && d.country.size() > 0 && d.country.size() <= 100
+        && d.description is string && d.description.size() <= 2000
+        && d.reviewCount is int && d.reviewCount >= 0 && d.reviewCount <= 10000000
+        && d.group in ['popular','underrated','hiddenGem']
+        && amount(d.budgetPerDay) && d.budgetCurrency == 'INR'
+        && d.suggestedMinutes is int && d.suggestedMinutes >= 15 && d.suggestedMinutes <= 600;
+    }
+    function validPackage(d) {
+      return validListing(d) && d.title is string && d.title.size() > 0 && d.title.size() <= 120
+        && d.destination is string && d.destination.size() > 0 && d.destination.size() <= 150
+        && amount(d.pricePerPerson) && d.pricePerPerson > 0 && d.currency == 'INR'
+        && d.durationDays is int && d.durationDays >= 1 && d.durationDays <= 30
+        && d.isHot is bool && d.includes is list && d.includes.size() > 0 && d.includes.size() <= 20
+        && d.dayPlan is list && d.dayPlan.size() == d.durationDays;
+    }
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function amount(n) { return n is number && n >= 0 && n <= 100000000; }
+    function currency(c) { return c in ['INR', 'USD']; }
+    function validProfile(d) {
+      return d.keys().hasAll(['displayName','phone','city','createdAt','updatedAt'])
+        && d.keys().hasOnly(['displayName','phone','city','createdAt','updatedAt'])
+        && d.displayName is string && d.displayName.size() >= 2 && d.displayName.size() <= 80
+        && d.phone is string && d.phone.size() <= 30 && d.city is string && d.city.size() <= 100
+        && d.createdAt is timestamp && d.updatedAt == request.time;
+    }
+    match /destinations/{id} {
+      allow read: if admin() || (request.auth != null && resource.data.active == true);
+      allow create, update: if admin() && id.matches('^[A-Za-z0-9_-]{1,80}$') && validDestination(request.resource.data);
+      allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['active']) && request.resource.data.active is bool;
+      allow delete: if admin() && resource.data.active == false;
+    }
+    match /packages/{id} {
+      allow read: if admin() || (request.auth != null && resource.data.active == true);
+      allow create, update: if admin() && id.matches('^[A-Za-z0-9_-]{1,80}$') && validPackage(request.resource.data);
+      allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['active']) && request.resource.data.active is bool;
+      allow delete: if admin() && resource.data.active == false;
+    }
+    match /users/{uid} {
+      allow read: if owner(uid) || admin();
+      allow create: if owner(uid) && validProfile(request.resource.data) && request.resource.data.createdAt == request.time;
+      allow update: if (owner(uid) || admin()) && validProfile(request.resource.data)
+        && request.resource.data.createdAt == resource.data.createdAt;
+      allow delete: if false;
+      match /wishlist/{id} {
+        allow read, delete: if owner(uid);
+        allow create: if owner(uid)
+          && request.resource.data.keys().hasAll(['destinationId','createdAt'])
+          && request.resource.data.keys().hasOnly(['destinationId','createdAt'])
+          && request.resource.data.destinationId == id && request.resource.data.createdAt == request.time
+          && get(/databases/$(database)/documents/destinations/$(id)).data.active == true;
+        allow update: if false;
+      }
+      match /visited/{id} {
+        function validVisit(d) {
+          return d.keys().hasAll(['destinationId','name','country','visitedDate','rating','note','spent','currency','createdAt','updatedAt'])
+            && d.keys().hasOnly(['destinationId','name','country','visitedDate','rating','note','spent','currency','createdAt','updatedAt'])
+            && d.destinationId == id && d.name is string && d.name.size() > 0 && d.name.size() <= 120
+            && d.country is string && d.country.size() > 0 && d.country.size() <= 100
+            && d.visitedDate is timestamp && d.visitedDate >= timestamp.date(2000,1,1) && d.visitedDate <= request.time
+            && d.rating is int && d.rating >= 0 && d.rating <= 5
+            && d.note is string && d.note.size() <= 500 && amount(d.spent) && currency(d.currency)
+            && d.createdAt is timestamp && d.updatedAt == request.time;
+        }
+        allow read, delete: if owner(uid);
+        allow create: if owner(uid) && validVisit(request.resource.data)
+          && request.resource.data.createdAt == request.time
+          && get(/databases/$(database)/documents/destinations/$(id)).data.active == true
+          && request.resource.data.name == get(/databases/$(database)/documents/destinations/$(id)).data.name
+          && request.resource.data.country == get(/databases/$(database)/documents/destinations/$(id)).data.country;
+        allow update: if owner(uid) && validVisit(request.resource.data)
+          && request.resource.data.createdAt == resource.data.createdAt
+          && request.resource.data.name == resource.data.name && request.resource.data.country == resource.data.country;
+      }
+      match /itineraries/{tripId} {
+        function validTrip(d) {
+          return d.keys().hasAll(['title','destination','startDate','dayCount','travelers','budget','currency','travelStyle','status','packageId','baseCost','transportCost','foodCost','estimatedTotal','stopCount','revision','createdAt','updatedAt'])
+            && d.keys().hasOnly(['title','destination','startDate','dayCount','travelers','budget','currency','travelStyle','status','packageId','baseCost','transportCost','foodCost','estimatedTotal','stopCount','revision','createdAt','updatedAt'])
+            && d.title is string && d.title.size() >= 2 && d.title.size() <= 80
+            && d.destination is string && d.destination.size() >= 2 && d.destination.size() <= 150
+            && d.startDate is timestamp && d.startDate >= timestamp.date(2000,1,1) && d.startDate < timestamp.date(2100,1,1)
+            && d.dayCount is int && d.dayCount >= 1 && d.dayCount <= 30
+            && d.travelers is int && d.travelers >= 1 && d.travelers <= 20
+            && amount(d.budget) && currency(d.currency)
+            && d.travelStyle in ['solo','couple','friends','family','other'] && d.status in ['planned','completed']
+            && d.packageId is string && d.packageId.size() <= 100
+            && amount(d.baseCost) && amount(d.transportCost) && amount(d.foodCost) && amount(d.estimatedTotal)
+            && d.stopCount is int && d.stopCount >= 0 && d.stopCount <= 60
+            && d.revision is int && d.revision > 0
+            && d.createdAt is timestamp && d.updatedAt == request.time;
+        }
+        allow read, delete: if owner(uid);
+        allow create: if owner(uid) && validTrip(request.resource.data)
+          && request.resource.data.revision == 1 && request.resource.data.createdAt == request.time;
+        allow update: if owner(uid) && validTrip(request.resource.data)
+          && request.resource.data.revision == resource.data.revision + 1
+          && request.resource.data.createdAt == resource.data.createdAt;
+        match /stops/{stopId} {
+          function validStop(d) {
+            let path = /databases/$(database)/documents/users/$(uid)/itineraries/$(tripId);
+            let p = getAfter(path).data;
+            return stopId.matches('^[A-Za-z0-9_-]{1,80}$')
+              && p.updatedAt == request.time
+              && p.revision == (exists(path) ? get(path).data.revision + 1 : 1)
+              && d.keys().hasAll(['day','name','location','destinationId','startMinutes','durationMinutes','costPerPerson','note'])
+              && d.keys().hasOnly(['day','name','location','destinationId','startMinutes','durationMinutes','costPerPerson','note'])
+              && d.day is int && d.day >= 1 && d.day <= p.dayCount
+              && d.name is string && d.name.size() > 0 && d.name.size() <= 120
+              && d.location is string && d.location.size() <= 150
+              && d.destinationId is string && d.destinationId.size() <= 100
+              && d.startMinutes is int && d.startMinutes >= 0
+              && d.durationMinutes is int && d.durationMinutes >= 15 && d.durationMinutes <= 1440
+              && d.startMinutes + d.durationMinutes <= 1440
+              && amount(d.costPerPerson) && d.note is string && d.note.size() <= 500;
+          }
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validStop(request.resource.data);
+        }
+      }
+      match /bookings/{id} {
+        allow update: if admin()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','updatedAt'])
+          && request.resource.data.updatedAt == request.time
+          && ((resource.data.status == 'requested' && request.resource.data.status in ['approved','rejected','cancelled'])
+            || (resource.data.status == 'approved' && request.resource.data.status == 'cancelled'));
+
+        function validRequest(d) {
+          let p = get(/databases/$(database)/documents/packages/$(d.packageId)).data;
+          return d.keys().hasAll(['packageId','packageTitle','destination','travelers','departureDate','pricePerPerson','totalPrice','currency','status','createdAt','updatedAt'])
+            && d.keys().hasOnly(['packageId','packageTitle','destination','travelers','departureDate','pricePerPerson','totalPrice','currency','status','createdAt','updatedAt'])
+            && d.packageId is string && p.active == true
+            && d.packageTitle == p.title && d.destination == p.destination
+            && d.travelers is int && d.travelers >= 1 && d.travelers <= 10
+            && d.pricePerPerson == p.pricePerPerson && d.totalPrice == p.pricePerPerson * d.travelers
+            && d.currency == p.currency && currency(d.currency)
+            && d.departureDate is timestamp && d.departureDate > request.time
+            && d.departureDate < request.time + duration.value(366, 'd')
+            && d.status == 'requested' && d.createdAt == request.time && d.updatedAt == request.time;
+        }
+        allow read: if owner(uid);
+        allow create: if owner(uid) && validRequest(request.resource.data);
+        allow update: if owner(uid) && resource.data.status == 'requested'
+          && resource.data.departureDate > request.time
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','updatedAt'])
+          && request.resource.data.status == 'cancelled' && request.resource.data.updatedAt == request.time;
+        allow delete: if false;
+      }
+    }
+    // Read access for the user directory, private activity views, and booking collection-group query.
+    match /users/{uid}/{private=**} { allow read: if admin(); }
+    match /{path=**}/bookings/{id} { allow read: if admin(); }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

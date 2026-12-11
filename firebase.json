@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "travelmate-app-shubh",
+          "configurations": {
+            "android": "1:557894333988:android:32b5437142be89e7abcab1",
+            "ios": "1:557894333988:ios:37422878640aaeadabcab1",
+            "web": "1:557894333988:web:e5b8bae1d4e5503fabcab1"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "travelmate-app-shubh",
+          "appId": "1:557894333988:android:32b5437142be89e7abcab1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}

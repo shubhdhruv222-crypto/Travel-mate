@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="google-signin-client_id" content="557894333988-cd2n0f5ibj13j486au9oad2evs1ii9kr.apps.googleusercontent.com">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="TravelMate — discover places, plan trips and manage your travel.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="TravelMate">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=travelmate-20261024"/>
+
+  <title>TravelMate</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <style>
+    body { margin: 0; background: #f5f7fc; }
+    #travelmate-loading { position: fixed; inset: 0; z-index: 9999; display: grid;
+      place-items: center; padding: 24px; background: #f5f7fc; color: #1c2a43;
+      font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+    #travelmate-loading .content { max-width: 420px; }
+    #travelmate-loading img { width: 80px; height: 80px; border-radius: 20px; }
+    #travelmate-loading h1 { margin: 16px 0 8px; font-size: 28px; }
+    #travelmate-loading p { color: #536782; }
+    #travelmate-loading .spinner { width: 28px; height: 28px; margin: 20px auto;
+      border: 3px solid #dce5f5; border-top-color: #0759c7; border-radius: 50%;
+      animation: travelmate-spin 1s linear infinite; }
+    #travelmate-loading button { border: 0; border-radius: 10px; padding: 12px 24px;
+      font: inherit; background: #0759c7; color: white; cursor: pointer; }
+    #travelmate-loading button[hidden] { display: none; }
+    @keyframes travelmate-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { #travelmate-loading .spinner { animation: none; } }
+  </style>
+  <div id="travelmate-loading" role="status" aria-live="polite">
+    <div class="content">
+      <img src="favicon.png" alt="">
+      <h1>TravelMate</h1>
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="travelmate-loading-message">Getting your journey ready…</p>
+      <button id="travelmate-reload" type="button" hidden>Reload</button>
+      <noscript>Enable JavaScript in Chrome to open TravelMate.</noscript>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const loading = document.getElementById('travelmate-loading');
+      const message = document.getElementById('travelmate-loading-message');
+      const retry = document.getElementById('travelmate-reload');
+      const slow = setTimeout(() => {
+        message.textContent = 'Still starting. The first development run can take a few minutes.';
+        retry.hidden = false;
+      }, 45000);
+      retry.addEventListener('click', () => window.location.reload());
+      window.addEventListener('flutter-first-frame', () => {
+        clearTimeout(slow);
+        loading.remove();
+      }, {once: true});
+      const failed = () => {
+        if (!loading.isConnected) return;
+        clearTimeout(slow);
+        message.textContent = 'TravelMate could not finish loading. Check your connection and reload.';
+        retry.hidden = false;
+      };
+      window.addEventListener('error', failed, true);
+      window.addEventListener('unhandledrejection', failed);
+    })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,1070 @@
+{
+  "destinations": [
+    {
+      "id": "d1",
+      "name": "Santorini",
+      "country": "Greece",
+      "imageUrl": "https://images.pexels.com/photos/13900613/pexels-photo-13900613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.9,
+      "reviewCount": 2841,
+      "active": true,
+      "categories": [
+        "beach",
+        "sightseeing"
+      ],
+      "group": "popular",
+      "budgetPerDay": 150,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Santorini itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 2841,
+      "imageUrls": [
+        "https://images.pexels.com/photos/13900613/pexels-photo-13900613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/16771738/pexels-photo-16771738.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/17919743/pexels-photo-17919743.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/30445888/pexels-photo-30445888.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/23928841/pexels-photo-23928841.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/10347534/pexels-photo-10347534.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "Bali",
+      "country": "Indonesia",
+      "imageUrl": "https://images.pexels.com/photos/4737702/pexels-photo-4737702.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.8,
+      "reviewCount": 3521,
+      "active": true,
+      "categories": [
+        "beach",
+        "heritage",
+        "food"
+      ],
+      "group": "popular",
+      "budgetPerDay": 75,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Bali itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 3521,
+      "imageUrls": [
+        "https://images.pexels.com/photos/4737702/pexels-photo-4737702.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36561846/pexels-photo-36561846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36133242/pexels-photo-36133242.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36388160/pexels-photo-36388160.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/10880340/pexels-photo-10880340.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/5992583/pexels-photo-5992583.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "d3",
+      "name": "Kyoto",
+      "country": "Japan",
+      "imageUrl": "https://images.pexels.com/photos/19031632/pexels-photo-19031632.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.9,
+      "reviewCount": 1987,
+      "active": true,
+      "categories": [
+        "heritage",
+        "city",
+        "food"
+      ],
+      "group": "popular",
+      "budgetPerDay": 125,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Kyoto itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 1987,
+      "imageUrls": [
+        "https://images.pexels.com/photos/19031632/pexels-photo-19031632.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36717836/pexels-photo-36717836.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31302178/pexels-photo-31302178.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31223319/pexels-photo-31223319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31604486/pexels-photo-31604486.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31721500/pexels-photo-31721500.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "d4",
+      "name": "Amalfi Coast",
+      "country": "Italy",
+      "imageUrl": "https://images.pexels.com/photos/27565287/pexels-photo-27565287.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.7,
+      "reviewCount": 1452,
+      "active": true,
+      "categories": [
+        "beach",
+        "sightseeing"
+      ],
+      "group": "underrated",
+      "budgetPerDay": 160,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Amalfi Coast itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 1452,
+      "imageUrls": [
+        "https://images.pexels.com/photos/27565287/pexels-photo-27565287.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35493327/pexels-photo-35493327.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33732740/pexels-photo-33732740.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/18030909/pexels-photo-18030909.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/17807444/pexels-photo-17807444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35438898/pexels-photo-35438898.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "d5",
+      "name": "Maldives",
+      "country": "Maldives",
+      "imageUrl": "https://images.pexels.com/photos/1320686/pexels-photo-1320686.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.9,
+      "reviewCount": 4213,
+      "active": true,
+      "categories": [
+        "beach",
+        "wildlife"
+      ],
+      "group": "popular",
+      "budgetPerDay": 250,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Maldives itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 4213,
+      "imageUrls": [
+        "https://images.pexels.com/photos/1320686/pexels-photo-1320686.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/1266833/pexels-photo-1266833.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/6266323/pexels-photo-6266323.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35133706/pexels-photo-35133706.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/29289155/pexels-photo-29289155.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "d6",
+      "name": "Patagonia",
+      "country": "Argentina",
+      "imageUrl": "https://images.pexels.com/photos/21633123/pexels-photo-21633123.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.8,
+      "reviewCount": 987,
+      "active": true,
+      "categories": [
+        "mountains",
+        "trekking",
+        "wildlife"
+      ],
+      "group": "hiddenGem",
+      "budgetPerDay": 110,
+      "budgetCurrency": "USD",
+      "description": "Build a personal Patagonia itinerary with local exploration and leisure time.",
+      "region": "",
+      "suggestedMinutes": 120,
+      "popularity": 987,
+      "imageUrls": [
+        "https://images.pexels.com/photos/21633123/pexels-photo-21633123.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/21524817/pexels-photo-21524817.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/13203424/pexels-photo-13203424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33447741/pexels-photo-33447741.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33213836/pexels-photo-33213836.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33714483/pexels-photo-33714483.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_manali",
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "imageUrl": "https://images.pexels.com/photos/36721857/pexels-photo-36721857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.3,
+      "reviewCount": 80,
+      "active": true,
+      "categories": [
+        "mountains",
+        "trekking"
+      ],
+      "group": "popular",
+      "budgetPerDay": 2200,
+      "budgetCurrency": "INR",
+      "description": "Create your own Manali plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 80,
+      "imageUrls": [
+        "https://images.pexels.com/photos/36721857/pexels-photo-36721857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36721862/pexels-photo-36721862.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36721859/pexels-photo-36721859.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/15934092/pexels-photo-15934092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/29136342/pexels-photo-29136342.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31776507/pexels-photo-31776507.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_kasol",
+      "name": "Kasol",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "imageUrl": "https://images.pexels.com/photos/37015004/pexels-photo-37015004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.4,
+      "reviewCount": 117,
+      "active": true,
+      "categories": [
+        "mountains",
+        "river",
+        "trekking"
+      ],
+      "group": "underrated",
+      "budgetPerDay": 1800,
+      "budgetCurrency": "INR",
+      "description": "Create your own Kasol plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 117,
+      "imageUrls": [
+        "https://images.pexels.com/photos/37015004/pexels-photo-37015004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/2961109/pexels-photo-2961109.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/23533608/pexels-photo-23533608.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33014478/pexels-photo-33014478.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/34363686/pexels-photo-34363686.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/16657999/pexels-photo-16657999.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_udaipur",
+      "name": "Udaipur",
+      "country": "India",
+      "region": "Rajasthan",
+      "imageUrl": "https://images.pexels.com/photos/35870476/pexels-photo-35870476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.5,
+      "reviewCount": 154,
+      "active": true,
+      "categories": [
+        "heritage",
+        "sightseeing",
+        "city",
+        "food"
+      ],
+      "group": "popular",
+      "budgetPerDay": 2000,
+      "budgetCurrency": "INR",
+      "description": "Create your own Udaipur plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 154,
+      "imageUrls": [
+        "https://images.pexels.com/photos/35870476/pexels-photo-35870476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/30778279/pexels-photo-30778279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/36963356/pexels-photo-36963356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/33658452/pexels-photo-33658452.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35266294/pexels-photo-35266294.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35338837/pexels-photo-35338837.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_goa",
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "imageUrl": "https://images.pexels.com/photos/28368718/pexels-photo-28368718.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.6,
+      "reviewCount": 191,
+      "active": true,
+      "categories": [
+        "beach",
+        "food",
+        "heritage"
+      ],
+      "group": "popular",
+      "budgetPerDay": 2500,
+      "budgetCurrency": "INR",
+      "description": "Create your own Goa plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 191,
+      "imageUrls": [
+        "https://images.pexels.com/photos/28368718/pexels-photo-28368718.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/19115417/pexels-photo-19115417.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/27869485/pexels-photo-27869485.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/34178870/pexels-photo-34178870.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/34326146/pexels-photo-34326146.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/28368721/pexels-photo-28368721.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_rishikesh",
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "imageUrl": "https://images.pexels.com/photos/38044216/pexels-photo-38044216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.3,
+      "reviewCount": 228,
+      "active": true,
+      "categories": [
+        "river",
+        "trekking",
+        "sightseeing"
+      ],
+      "group": "popular",
+      "budgetPerDay": 1800,
+      "budgetCurrency": "INR",
+      "description": "Create your own Rishikesh plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 228,
+      "imageUrls": [
+        "https://images.pexels.com/photos/38044216/pexels-photo-38044216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/13918457/pexels-photo-13918457.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/19511794/pexels-photo-19511794.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/32441927/pexels-photo-32441927.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/28570072/pexels-photo-28570072.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/37010565/pexels-photo-37010565.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_spiti",
+      "name": "Spiti Valley",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "imageUrl": "https://images.pexels.com/photos/39003874/pexels-photo-39003874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.4,
+      "reviewCount": 265,
+      "active": true,
+      "categories": [
+        "mountains",
+        "heritage"
+      ],
+      "group": "hiddenGem",
+      "budgetPerDay": 2800,
+      "budgetCurrency": "INR",
+      "description": "Create your own Spiti Valley plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 265,
+      "imageUrls": [
+        "https://images.pexels.com/photos/39003874/pexels-photo-39003874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31756521/pexels-photo-31756521.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/37484295/pexels-photo-37484295.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31874833/pexels-photo-31874833.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/35441453/pexels-photo-35441453.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/31874845/pexels-photo-31874845.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_ziro",
+      "name": "Ziro",
+      "country": "India",
+      "region": "Arunachal Pradesh",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ziro_Valley_View.jpg",
+      "rating": 4.5,
+      "reviewCount": 302,
+      "active": true,
+      "categories": [
+        "mountains",
+        "heritage"
+      ],
+      "group": "hiddenGem",
+      "budgetPerDay": 2200,
+      "budgetCurrency": "INR",
+      "description": "Create your own Ziro plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 302,
+      "imageUrls": [
+        "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ziro_Valley_View.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/61/Ziro_valley_of_Aruncahl_in_summer_season.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b8/ZIRO_in_Arunachal_Pradesh%2C_India_-_June_2024.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ziro_and_its_green_valley.jpg/1280px-Ziro_and_its_green_valley.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Clean_ziro_green_ziro.jpeg/1280px-Clean_ziro_green_ziro.jpeg",
+        "https://images.pexels.com/photos/34319085/pexels-photo-34319085.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    },
+    {
+      "id": "india_gokarna",
+      "name": "Gokarna",
+      "country": "India",
+      "region": "Karnataka",
+      "imageUrl": "https://images.pexels.com/photos/19993279/pexels-photo-19993279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.6,
+      "reviewCount": 339,
+      "active": true,
+      "categories": [
+        "beach",
+        "trekking"
+      ],
+      "group": "underrated",
+      "budgetPerDay": 1700,
+      "budgetCurrency": "INR",
+      "description": "Create your own Gokarna plan with local exploration, leisure and time for travel between stops.",
+      "suggestedMinutes": 120,
+      "popularity": 339,
+      "imageUrls": [
+        "https://images.pexels.com/photos/19993279/pexels-photo-19993279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/30176178/pexels-photo-30176178.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/2068378/pexels-photo-2068378.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/16770442/pexels-photo-16770442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/30873476/pexels-photo-30873476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/11659295/pexels-photo-11659295.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "p1",
+      "title": "Greek Island Escape",
+      "destination": "Santorini, Greece",
+      "imageUrl": "https://images.pexels.com/photos/13900613/pexels-photo-13900613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.9,
+      "durationDays": 7,
+      "pricePerPerson": 1299,
+      "currency": "USD",
+      "isHot": true,
+      "includes": [
+        "Flight",
+        "Hotel",
+        "Breakfast",
+        "Tour"
+      ],
+      "active": true,
+      "categories": [
+        "beach",
+        "sightseeing"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and village walk",
+          "activities": [
+            "Arrival and village walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Coastal viewpoints",
+          "activities": [
+            "Coastal viewpoints",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Explore local streets",
+          "activities": [
+            "Explore local streets",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Beach and leisure day",
+          "activities": [
+            "Beach and leisure day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Island culture day",
+          "activities": [
+            "Island culture day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Free time and favorites",
+          "activities": [
+            "Free time and favorites",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Departure",
+          "activities": [
+            "Departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Bali Spirit & Culture",
+      "destination": "Bali, Indonesia",
+      "imageUrl": "https://images.pexels.com/photos/4737702/pexels-photo-4737702.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.8,
+      "durationDays": 10,
+      "pricePerPerson": 899,
+      "currency": "USD",
+      "isHot": false,
+      "includes": [
+        "Hotel",
+        "Breakfast",
+        "Spa",
+        "Tour"
+      ],
+      "active": true,
+      "categories": [
+        "beach",
+        "heritage",
+        "food"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and settle in",
+          "activities": [
+            "Arrival and settle in",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Village culture",
+          "activities": [
+            "Village culture",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Temple and garden stops",
+          "activities": [
+            "Temple and garden stops",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Local food trail",
+          "activities": [
+            "Local food trail",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Beach day",
+          "activities": [
+            "Beach day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Nature walk",
+          "activities": [
+            "Nature walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Craft and market day",
+          "activities": [
+            "Craft and market day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Choose your own activity",
+          "activities": [
+            "Choose your own activity",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Relaxed day",
+          "activities": [
+            "Relaxed day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Departure",
+          "activities": [
+            "Departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Japan Cherry Blossom",
+      "destination": "Kyoto & Tokyo, Japan",
+      "imageUrl": "https://images.pexels.com/photos/19031632/pexels-photo-19031632.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.9,
+      "durationDays": 12,
+      "pricePerPerson": 2199,
+      "currency": "USD",
+      "isHot": true,
+      "includes": [
+        "Flight",
+        "Hotel",
+        "JR Pass",
+        "Guide"
+      ],
+      "active": true,
+      "categories": [
+        "heritage",
+        "city",
+        "food"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival",
+          "activities": [
+            "Arrival",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Historic Kyoto",
+          "activities": [
+            "Historic Kyoto",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Gardens and temples",
+          "activities": [
+            "Gardens and temples",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Local food trail",
+          "activities": [
+            "Local food trail",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Kyoto neighborhoods",
+          "activities": [
+            "Kyoto neighborhoods",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Free exploration",
+          "activities": [
+            "Free exploration",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Travel day to Tokyo",
+          "activities": [
+            "Travel day to Tokyo",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Tokyo city walk",
+          "activities": [
+            "Tokyo city walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Museums and culture",
+          "activities": [
+            "Museums and culture",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Shopping and markets",
+          "activities": [
+            "Shopping and markets",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 11,
+          "title": "Return to favorites",
+          "activities": [
+            "Return to favorites",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 12,
+          "title": "Departure",
+          "activities": [
+            "Departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Maldives Overwater Bliss",
+      "destination": "Maldives",
+      "imageUrl": "https://images.pexels.com/photos/1320686/pexels-photo-1320686.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 5.0,
+      "durationDays": 6,
+      "pricePerPerson": 3499,
+      "currency": "USD",
+      "isHot": false,
+      "includes": [
+        "Flight",
+        "Villa",
+        "All-inclusive",
+        "Diving"
+      ],
+      "active": true,
+      "categories": [
+        "beach",
+        "wildlife"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and island orientation",
+          "activities": [
+            "Arrival and island orientation",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Beach and leisure",
+          "activities": [
+            "Beach and leisure",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Water activity day",
+          "activities": [
+            "Water activity day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Island walk",
+          "activities": [
+            "Island walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Free time",
+          "activities": [
+            "Free time",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Departure",
+          "activities": [
+            "Departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "Patagonia Adventure",
+      "destination": "Patagonia, Argentina",
+      "imageUrl": "https://images.pexels.com/photos/21633123/pexels-photo-21633123.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.7,
+      "durationDays": 14,
+      "pricePerPerson": 1799,
+      "currency": "USD",
+      "isHot": false,
+      "includes": [
+        "Hotel",
+        "Guide",
+        "Meals",
+        "Equipment"
+      ],
+      "active": true,
+      "categories": [
+        "mountains",
+        "trekking",
+        "wildlife"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and orientation",
+          "activities": [
+            "Arrival and orientation",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Scenery walk",
+          "activities": [
+            "Scenery walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Guided outdoor day",
+          "activities": [
+            "Guided outdoor day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Rest and local exploration",
+          "activities": [
+            "Rest and local exploration",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Nature viewpoints",
+          "activities": [
+            "Nature viewpoints",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Choose your own hike",
+          "activities": [
+            "Choose your own hike",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Travel buffer day",
+          "activities": [
+            "Travel buffer day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Village and culture",
+          "activities": [
+            "Village and culture",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Outdoor day",
+          "activities": [
+            "Outdoor day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Rest day",
+          "activities": [
+            "Rest day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 11,
+          "title": "Photography walk",
+          "activities": [
+            "Photography walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 12,
+          "title": "Return to favorites",
+          "activities": [
+            "Return to favorites",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 13,
+          "title": "Relaxed day",
+          "activities": [
+            "Relaxed day",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 14,
+          "title": "Departure",
+          "activities": [
+            "Departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india_mountain",
+      "title": "Himachal Student Escape",
+      "destination": "Manali & Kasol, India",
+      "imageUrl": "https://images.pexels.com/photos/36721857/pexels-photo-36721857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.6,
+      "durationDays": 4,
+      "pricePerPerson": 7500,
+      "currency": "INR",
+      "isHot": true,
+      "includes": [
+        "Sample stay",
+        "Local sightseeing plan"
+      ],
+      "active": true,
+      "categories": [
+        "mountains",
+        "trekking",
+        "river"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and Manali walk",
+          "activities": [
+            "Arrival and Manali walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Mountain viewpoints",
+          "activities": [
+            "Mountain viewpoints",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Kasol river walk",
+          "activities": [
+            "Kasol river walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leisure and departure",
+          "activities": [
+            "Leisure and departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india_coast",
+      "title": "Goa Coastal Break",
+      "destination": "Goa, India",
+      "imageUrl": "https://images.pexels.com/photos/28368718/pexels-photo-28368718.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.6,
+      "durationDays": 3,
+      "pricePerPerson": 6500,
+      "currency": "INR",
+      "isHot": true,
+      "includes": [
+        "Sample stay",
+        "Local sightseeing plan"
+      ],
+      "active": true,
+      "categories": [
+        "beach",
+        "heritage",
+        "food"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and beach time",
+          "activities": [
+            "Arrival and beach time",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Heritage and local food",
+          "activities": [
+            "Heritage and local food",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Beach morning and departure",
+          "activities": [
+            "Beach morning and departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india_heritage",
+      "title": "Udaipur Heritage Weekend",
+      "destination": "Udaipur, India",
+      "imageUrl": "https://images.pexels.com/photos/35870476/pexels-photo-35870476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "rating": 4.6,
+      "durationDays": 3,
+      "pricePerPerson": 4800,
+      "currency": "INR",
+      "isHot": true,
+      "includes": [
+        "Sample stay",
+        "Local sightseeing plan"
+      ],
+      "active": true,
+      "categories": [
+        "heritage",
+        "sightseeing",
+        "city"
+      ],
+      "dayPlan": [
+        {
+          "day": 1,
+          "title": "Arrival and heritage walk",
+          "activities": [
+            "Arrival and heritage walk",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Sightseeing and lakeside evening",
+          "activities": [
+            "Sightseeing and lakeside evening",
+            "Meal and leisure time"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Local market and departure",
+          "activities": [
+            "Local market and departure",
+            "Meal and leisure time"
+          ]
+        }
+      ]
+    }
+  ]
+}

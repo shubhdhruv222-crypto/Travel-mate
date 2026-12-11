@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557894333988",
+    "project_id": "travelmate-app-shubh",
+    "storage_bucket": "travelmate-app-shubh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557894333988:android:32b5437142be89e7abcab1",
+        "android_client_info": {
+          "package_name": "com.travelmate.travel_mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC88cG9WgnmqljwgFpehUmnj7gwyExD5Ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
