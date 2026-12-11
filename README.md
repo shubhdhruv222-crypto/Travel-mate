@@ -1,3 +1,4 @@
+
 # TravelMate
 
 A Flutter travel companion with Firebase authentication, destination discovery, saved places, itinerary planning and booking requests.
@@ -9,3 +10,6 @@ Open the `travel_mate` folder containing `pubspec.yaml` in Android Studio. Use y
 Existing features remain: email/password and Google sign-in, registration, password reset, profile editing, Firestore wishlists, visited-place memories, customizable package plans, private itineraries and booking request/cancellation. Prices and ratings in the bundled sample catalogue are demonstration data. Bookings are requests and do not process payment or confirm a reservation.
 
 This design update requires no new Firestore collections or rule changes. For initial Firebase installation, use **BACKEND_SETUP.md**. **UPGRADE.md** describes the earlier planner/catalogue upgrade; its database deployment steps are only needed if your backend does not already support those existing features.
+
+# Travel-mate
+A Flutter app for discovering destinations and planning trips, with Firebase integration.
